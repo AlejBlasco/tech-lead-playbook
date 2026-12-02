@@ -129,7 +129,7 @@ My own figures: about a 50% chance that it is ready behind the flag within 4.5 w
 
 ## What I would do and why
 
-I would not give a date before the spike. The two days with Paylane's sandbox remove the largest uncertainty, and the estimate after them is worth more than the one before. If the product owner needs a date today, I would give the high end (six weeks) and say that it is the high end. I would also keep the reconciliation job and the `RefundFailed` state in scope whatever happens to the date: they are what protects the guest's money, and they are the first thing teams cut and the last thing they regret. <!-- TODO(alex): confirm or rewrite -->
+I would not give a date before the spike. The two days with Paylane's sandbox remove the largest uncertainty, and the estimate after them is worth more than the one before. If the product owner needs a date today, I would give the high end (six weeks) and say that it is the high end. I would also keep the reconciliation job and the `RefundFailed` state in scope whatever happens to the date: they are what protects the guest's money, and they are the first thing teams cut and the last thing they regret.
 
 ## Related
 
