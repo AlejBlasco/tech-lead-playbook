@@ -32,7 +32,7 @@ A principle is only useful if a reasonable person could argue against it. Each o
 
 **Why it matters.** Most "we should do X" arguments are really "X worked where I last worked". The same technique is right for a 60-person platform team and wrong for 5 developers with no SRE.
 
-**Example.** Acme Reservations is a good fit for a message broker between Bookings and Notifications on paper. With no one on call for broker incidents, a lost-message bug on Saturday night becomes a developer's evening. In a company with a platform team, the same design would be an easy yes. The ADR records the context so the answer can be revisited when it changes ([ADR 0001](adr/0001-modular-monolith-vs-microservices.md)).
+**Example.** Acme Reservations is a good fit for a message broker between Bookings and Notifications on paper. With no SRE and only an informal developer rotation to handle broker incidents, a lost-message bug on Saturday night becomes a developer's evening. In a company with a platform team, the same design would be an easy yes. The ADR records the context so the answer can be revisited when it changes ([ADR 0001](adr/0001-modular-monolith-vs-microservices.md)).
 
 **When to apply.** Always, as the first step. It is cheap: five lines at the top of the decision.
 

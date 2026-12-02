@@ -1,7 +1,7 @@
 # ADR 0001: Modular monolith vs microservices
 
 - **Status:** Accepted
-- **Date:** 2026-01-12
+- **Date:** 2026-12-02
 - **Deciders:** Tech lead, the four other developers, product owner (informed)
 
 This is a worked example for the fictional [Acme Reservations](../example-project.md). It uses the [ADR template](../../templates/adr-template.md).
