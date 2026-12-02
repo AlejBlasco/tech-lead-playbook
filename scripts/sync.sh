@@ -2,10 +2,14 @@
 #
 # Copy the playbook templates into another repository.
 #
-# Usage: scripts/sync.sh <target-repo-path> [--dry-run] [--force]
+# Usage: scripts/sync.sh <target-repo-path> [--dry-run] [--force] [--github-only]
 #
-#   --dry-run   Show what would happen. Change nothing.
-#   --force     Overwrite files that already exist in the target.
+#   --dry-run      Show what would happen. Change nothing.
+#   --force        Overwrite files that already exist in the target.
+#   --github-only  Copy only the files that land under .github/ (the four issue
+#                  forms and the pull request template). Skips docs/adr/template.md
+#                  and docs/milestone-plan.md. Use it for an account-level
+#                  .github repository.
 #
 # Without --force, a file that already exists in the target is never touched.
 # Real ADRs (docs/adr/NNNN-*.md) are never touched: the only file written under
@@ -14,17 +18,19 @@
 set -euo pipefail
 
 usage() {
-  echo "Usage: $0 <target-repo-path> [--dry-run] [--force]" >&2
+  echo "Usage: $0 <target-repo-path> [--dry-run] [--force] [--github-only]" >&2
 }
 
 target=""
 dry_run=false
 force=false
+github_only=false
 
 for arg in "$@"; do
   case "$arg" in
     --dry-run) dry_run=true ;;
     --force) force=true ;;
+    --github-only) github_only=true ;;
     -h | --help)
       usage
       exit 0
@@ -129,8 +135,10 @@ for form in bug.yml config.yml debt.yml feature.yml; do
 done
 
 copy_file "templates/pull-request-template.md" ".github/pull_request_template.md"
-copy_file "templates/adr-template.md" "docs/adr/template.md" "skip-when-self-target"
-copy_file "templates/milestone-plan.md" "docs/milestone-plan.md" "skip-when-self-target"
+if [ "$github_only" != true ]; then
+  copy_file "templates/adr-template.md" "docs/adr/template.md" "skip-when-self-target"
+  copy_file "templates/milestone-plan.md" "docs/milestone-plan.md" "skip-when-self-target"
+fi
 
 echo
 if [ "$dry_run" = true ]; then

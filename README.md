@@ -26,7 +26,7 @@ Every example uses one invented product, [Acme Reservations](docs/example-projec
 
 ## Use it in your own repos
 
-`scripts/sync.sh <target-repo-path>` copies the issue forms, the pull request template, the ADR template and the milestone plan into another repository. It never overwrites an existing file unless you pass `--force`, and `--dry-run` shows what it would do. It does not touch your real ADRs.
+`scripts/sync.sh <target-repo-path>` copies the issue forms, the pull request template, the ADR template and the milestone plan into another repository. It never overwrites an existing file unless you pass `--force`, and `--dry-run` shows what it would do. It does not touch your real ADRs. For an account-level `.github` repository, use `--github-only`: it copies only the files that land under `.github/`.
 
 ## When NOT to apply this
 
