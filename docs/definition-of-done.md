@@ -75,4 +75,4 @@ Keep the default list at eight items or fewer. It has eight today, so adding one
 
 ## Related
 
-[Principles](principles.md) · [Pull request template](../templates/pull-request-template.md) · [Code review checklist](code-review/checklist.md) · [Example review](code-review/example-review.md) · [ADR guide](adr/README.md) · [Example project](example-project.md)
+[Principles](principles.md) · [Pull request template](../templates/pull-request-template.md) · [Estimation guide](estimation/guide.md) · [Technical debt](technical-debt.md) · [Code review checklist](code-review/checklist.md) · [Example review](code-review/example-review.md) · [ADR guide](adr/README.md) · [Example project](example-project.md)

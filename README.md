@@ -15,9 +15,18 @@ Every example uses one invented product, [Acme Reservations](docs/example-projec
 - [Principles](docs/principles.md): seven arguable stances for weighing technical decisions.
 - [ADR guide](docs/adr/README.md): what an ADR is, when to write one, how to number and link them.
 - [ADR template](templates/adr-template.md): the template, with the reason behind each field.
-- [Pull request template](templates/pull-request-template.md): three questions, a risk level and the default definition of done as a checklist.
+- [Pull request template](templates/pull-request-template.md): three questions, a risk level, the default definition of done as a checklist and notes for the reviewer.
 - [Code review checklist](docs/code-review/checklist.md): what to look at, what not to block on, how to label comments.
 - [Definition of done](docs/definition-of-done.md): a short default checklist and how to scale it by risk.
+- [Estimation guide](docs/estimation/guide.md): ranges instead of single numbers, assumptions, dependencies, and how to tell a product owner.
+- [Example estimate](docs/estimation/example-estimate.md): a complete estimate for refunding a deposit, with risks and the message to the product owner.
+- [Technical debt](docs/technical-debt.md): what counts as debt, how to register and rank it, with a prioritised register and a "what I would not fix" list.
+- [Milestone plan template](templates/milestone-plan.md): goal, scope, exit criteria, estimate as a range, risks and a review date.
+- [Issue forms](.github/ISSUE_TEMPLATE): feature, bug and technical debt forms, with the reason behind each field.
+
+## Use it in your own repos
+
+`scripts/sync.sh <target-repo-path>` copies the issue forms, the pull request template, the ADR template and the milestone plan into another repository. It never overwrites an existing file unless you pass `--force`, and `--dry-run` shows what it would do. It does not touch your real ADRs.
 
 ## When NOT to apply this
 

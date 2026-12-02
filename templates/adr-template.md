@@ -3,7 +3,6 @@
 <!--
 How to use: copy this file to docs/adr/NNNN-short-title.md and fill in every section.
 Delete the italic "why" lines if you like; they explain why each section exists.
-If you copy it into docs/adr/, change the principle links from ../docs/principles.md to ../principles.md.
 Keep it to one or two pages. If a section has nothing real to say, say so in a sentence instead of padding it.
 -->
 
@@ -67,7 +66,7 @@ Keep it to one or two pages. If a section has nothing real to say, say so in a s
 
 *Why: makes the reasoning traceable to shared values, and shows when the decision departs from them.*
 
-- [P?. Name](../docs/principles.md): how it applied, or why it was set aside
+- [P?. Name](https://github.com/AlejBlasco/tech-lead-playbook/blob/main/docs/principles.md): how it applied, or why it was set aside
 
 ## Revisit triggers
 

@@ -65,4 +65,4 @@ Keep ADRs in the repository next to the code, reviewed in pull requests like any
 
 ## Related
 
-[ADR template](../../templates/adr-template.md) · [Principles](../principles.md) · [Example project](../example-project.md) · [Definition of done](../definition-of-done.md)
+[ADR template](../../templates/adr-template.md) · [Principles](../principles.md) · [Example project](../example-project.md) · [Definition of done](../definition-of-done.md) · [Technical debt](../technical-debt.md) · [Estimation guide](../estimation/guide.md)

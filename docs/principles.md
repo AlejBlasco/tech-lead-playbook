@@ -126,4 +126,4 @@ Everything else in this repository can wait until the project or the team grows.
 
 ## Related
 
-[Example project](example-project.md) · [ADR 0001](adr/0001-modular-monolith-vs-microservices.md) · [ADR template](../templates/adr-template.md) · [Code review checklist](code-review/checklist.md) · [Definition of done](definition-of-done.md)
+[Example project](example-project.md) · [ADR 0001](adr/0001-modular-monolith-vs-microservices.md) · [ADR template](../templates/adr-template.md) · [Code review checklist](code-review/checklist.md) · [Definition of done](definition-of-done.md) · [Estimation guide](estimation/guide.md) · [Technical debt](technical-debt.md)

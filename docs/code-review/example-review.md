@@ -48,7 +48,9 @@ public interface IReservationRepository
 
 ### The change under review
 
-```csharp pr
+The code as submitted:
+
+```csharp
 public class DepositService
 {
     private readonly IPaylaneClient _paylane;
@@ -159,9 +161,9 @@ The PR has no tests.
 
 ## The fix
 
-This is roughly what the author sends back. It is not the only valid answer.
+This is roughly what the author sends back. It is not the only valid answer. The revised code:
 
-```csharp fix
+```csharp
 public enum DepositOutcome
 {
     Held,
