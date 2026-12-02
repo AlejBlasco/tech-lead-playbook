@@ -15,6 +15,7 @@ Every example uses one invented product, [Acme Reservations](docs/example-projec
 - [Principles](docs/principles.md): seven arguable stances for weighing technical decisions.
 - [ADR guide](docs/adr/README.md): what an ADR is, when to write one, how to number and link them.
 - [ADR template](templates/adr-template.md): the template, with the reason behind each field.
+- [Pull request template](templates/pull-request-template.md): three questions, a risk level and the default definition of done as a checklist.
 - [Code review checklist](docs/code-review/checklist.md): what to look at, what not to block on, how to label comments.
 - [Definition of done](docs/definition-of-done.md): a short default checklist and how to scale it by risk.
 
