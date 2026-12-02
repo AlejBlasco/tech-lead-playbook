@@ -71,7 +71,7 @@ The same developer changing how deposits are captured would hit the High or Crit
 
 ## What I would do and why
 
-Keep the default list at eight items or fewer and review it twice a year. Delete items nobody checks. Make the High and Critical rows the place where the team spends its effort. I would write the DoD into the pull request template so it is a visible checklist at the moment it is needed, not a page in a wiki. And I would not hold a team to a coverage number. If management insists on a metric, I would report coverage for the high-risk modules only and explain why. <!-- TODO(alex): confirm or rewrite -->
+Keep the default list at eight items or fewer. It has eight today, so adding one means removing one. Review it twice a year and after any incident it should have caught. If nobody checks an item, either automate it ([P5](principles.md#p5-automate-repetitive-work-after-it-has-hurt-twice)) or delete it; do not keep a rule that only exists on paper. Write the DoD into the pull request template so it is a visible checklist at the moment it is needed, not a page in a wiki, and show the extra High and Critical items only when the PR carries that risk label. I would not hold a team to a coverage number. If management insists on a metric, I would offer production bugs and rollbacks in the high-risk modules first, because they measure what the tests are for. If they still want coverage, I would report it for the high-risk modules only, say plainly that it is a signal and not a target, and not let it become one.
 
 ## Related
 

@@ -125,9 +125,9 @@ Rules for the labels:
 
 ## What I would do and why
 
-Review in this order: architecture first (is this the right change?), then security and error handling (will it hurt?), then tests, then readability. Fixing a variable name on a change that should not exist wastes everybody's time. Keep the **blocking** label rare. If more than a fifth of my comments are blocking, either the PRs are too big or I am not telling people what I expect before they write the code. <!-- TODO(alex): confirm or rewrite -->
+Review in this order: architecture first (is this the right change?), then security and error handling (will it hurt?), then tests, then readability, and performance only when the change is on a hot path. The sections above are grouped by topic, not by review order. Fixing a variable name on a change that should not exist wastes everybody's time. Keep the **blocking** label rare overall, though not in security, where the bar is lowest. If roughly one in five of my comments is blocking, I look for the cause: the PRs are too big, I am not telling people what I expect before they write the code, or I am blocking on taste.
 
-I would not require two approvals by default on a team of five. One thoughtful review is worth more than two rubber stamps. Payments and personal-data code is the exception. <!-- TODO(alex): confirm or rewrite -->
+I would not require two approvals by default on a team of five. With two mandatory reviewers each tends to assume the other checked the important part, and one person who owns the review reads more carefully. The cost is that knowledge of the code spreads more slowly, and I would offset that by rotating who reviews what, not by adding approvals. The exception is anything in the High or Critical rows of the [definition of done](../definition-of-done.md), such as Payments and personal-data code. For those, require a second reviewer who knows the domain, tell them what to look at, and enforce it with CODEOWNERS and branch protection so it does not depend on anyone remembering.
 
 ## Related
 

@@ -185,7 +185,7 @@ If a trigger fires, the first step is to extract the one module concerned, not t
 
 ## What I would do and why
 
-Modular monolith. The deadline and the absence of an SRE decide it before the architecture does. I would spend the saved time on observability and on the architecture test above, and I would hold the first boundary-violation PR as a learning moment, not as an incident. I would bring in a message broker only when a trigger fires, and then for one module. <!-- TODO(alex): confirm or rewrite -->
+Modular monolith. The team size and the deadline decide it before the architecture does: with no SRE and five months, the weeks microservices would cost are the weeks we would not have. I would spend part of that time on observability (structured logs with a correlation id per booking, error alerting and the DB dashboard) and on the architecture test above. The first boundary violation fails the build and the PR is blocked, but I would treat it as a conversation about why the shortcut was tempting, not as an incident. I would bring in a message broker only when the failure-isolation trigger fires, and then for one module.
 
 ## Related
 

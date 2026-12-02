@@ -112,7 +112,7 @@ A principle is only useful if a reasonable person could argue against it. Each o
 
 ## What I would do and why
 
-Start with P2 and P3 and nothing else. They cost the least and force the conversations the others depend on. Add the rest when the team has run into the problem each one fixes. I would treat P1 as the tie-breaker when two reasonable options are left, and P7 as the tie-breaker when the options are equally good. I would not try to apply all seven to every decision. <!-- TODO(alex): confirm or rewrite -->
+Start with P2 and P3 and nothing else, except P5's exception for irreversible mistakes (secrets, data loss, production). They cost five lines at the top of a decision and force the conversations the others depend on. Add the rest when the team hits the problem each one fixes: P6 when you argue about a module boundary or a public API, P4 when bugs reach QA without tests, P5 when the same manual task hurts a second time. When two reasonable options are left, choose the simpler (P1). If they are equally simple, choose the one that matches what the codebase already does (P7). I would not try to apply all seven to every decision.
 
 ## When NOT to apply this
 

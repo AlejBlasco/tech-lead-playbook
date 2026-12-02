@@ -9,7 +9,7 @@ When you want to see what "block on risk, not on taste" looks like in practice, 
 ## The pull request
 
 **Title:** Hold deposit when a booking has a card guarantee
-**Author:** a developer on the team. **Reviewer:** the tech lead.
+**Author:** a developer on the team. **Reviewer:** the tech lead, plus a second reviewer who knows Payments, as the [definition of done](../definition-of-done.md) requires for High-risk changes (their comments are not shown).
 **Description:** "Adds `DepositService`, called from the booking flow when the restaurant requires a deposit. Calls Paylane to hold €5 per guest. Works in the sandbox."
 
 The change is small (one class), which is exactly why it is easy to let it through.
@@ -228,7 +228,7 @@ Note what it still does not do: it does not handle timeouts that surface as `Tas
 
 ## What I would do and why
 
-Five blockers on a 40-line change would be too many on most PRs, and would be a sign that the work needed a conversation before the code. Here they are justified because the change is in Payments and handles personal data. In the comments I would write the harm, not the rule ("every worker thread waits on Paylane" teaches more than "do not use .Result"). I would approve with the nits and suggestions open once the blockers are fixed, without a second round. <!-- TODO(alex): confirm or rewrite -->
+Five blockers out of nine comments is far above the one-in-five I treat as a warning in the [checklist](checklist.md#what-i-would-do-and-why), and on most PRs it would mean the work needed a conversation before the code. Here they are justified: the change is in Payments and handles personal data, which is High risk in the [definition of done](../definition-of-done.md). Even so, the real fix is earlier: a change like this should have had a short design conversation before the first line. In the comments I would write the harm, not the rule ("every worker thread waits on Paylane" teaches more than "do not use .Result"). Once the blockers are fixed I would check only those changes, not re-review the whole PR, and approve with the nits and suggestions left open.
 
 ## Related
 

@@ -55,7 +55,7 @@ Fixing typos, adding a link or recording that a revisit trigger fired is fine. R
 
 ## What I would do and why
 
-Keep ADRs in the repository next to the code, reviewed in pull requests like anything else, so the discussion happens where the decision is made and the history is in git. I would write three to five ADRs a year on a team like Acme's, not thirty. If ADRs start to feel like a chore, the bar for writing them is too low. <!-- TODO(alex): confirm or rewrite -->
+Keep ADRs in the repository next to the code, reviewed in pull requests like anything else, so the discussion happens where the decision is made and the history is in git. Open the ADR before or together with the code, not after: an ADR written once the code is merged justifies the decision instead of testing it. On a team like Acme's I would expect a handful a year, not thirty. If ADRs start to feel like a chore, either the bar for writing them is too low or the template is too heavy.
 
 ## Index
 
