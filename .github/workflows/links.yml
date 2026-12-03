@@ -1,0 +1,32 @@
+name: Links
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  schedule:
+    # Mondays: external links rot without anyone touching the repository.
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          # Absolute links to this repository are checked against the checked-out
+          # files, so a pull request can link to a document it is adding.
+          args: >-
+            --no-progress
+            --include-fragments
+            --remap 'https://github.com/AlejBlasco/tech-lead-playbook/blob/master/(.*) file://${{ github.workspace }}/$1'
+            "./**/*.md"
+            "./.github/**/*.md"
+            "./.github/ISSUE_TEMPLATE/*.yml"
