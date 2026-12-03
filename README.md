@@ -23,6 +23,7 @@ Every example uses one invented product, [Acme Reservations](docs/example-projec
 - [Technical debt](docs/technical-debt.md): what counts as debt, how to register and rank it, with a prioritised register and a "what I would not fix" list.
 - [Milestone plan template](templates/milestone-plan.md): goal, scope, exit criteria, estimate as a range, risks and a review date.
 - [Issue forms](.github/ISSUE_TEMPLATE): feature, bug and technical debt forms, with the reason behind each field.
+- [Link check CI](docs/ci.md): what the workflow verifies, when it runs and what to do when it fails.
 
 ## Use it in your own repos
 
